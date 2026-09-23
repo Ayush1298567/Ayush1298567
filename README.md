@@ -1,20 +1,35 @@
-# Ayush Garg
+<h1 align="center">Ayush Garg</h1>
 
-16-year-old building drones, satellites, and the software that flies them. FPV pilot and solderer; I work across embedded, computer vision, and full-stack.
+<p align="center">
+  <a href="https://github.com/ayushg8">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=38C9B1&center=true&vCenter=true&width=620&lines=building+drones%2C+satellites%2C+and+the+software+that+flies+them;flight+software+%C2%B7+computer+vision+%C2%B7+ground+stations;FPV+pilot.+solderer.+ships+end+to+end." alt="building drones, satellites, and the software that flies them" />
+  </a>
+</p>
 
-### What I build
+```yaml
+whoami:
+  age: 16
+  focus: [autonomy, flight software, computer vision, ground control]
+  likes: problems with a real physical constraint   # power, link budget, pointing, safety
+  hands_on: [FPV drone builds, soldering, CAD]
+```
 
-Autonomy and ground software for robotics and aerospace — onboard flight logic, computer-vision pipelines, and the operator tools that command them — plus AI applications I ship end to end. I like problems with a real physical constraint: power, link budget, pointing, safety.
+### Flight hardware
 
-### Selected projects
+| | |
+|---|---|
+| **[MuraltZ CubeSat · Flight Software](https://github.com/ayushg8/MIT-BWSI-Cubesat)** | Raspberry Pi flight software that gates image capture on live IMU stability and nadir lock, scores frames on board, and downlinks the highest-priority images over a throttled link. Built at MIT Beaver Works. |
+| **[MuraltZ CubeSat · Ground Control Station](https://github.com/ayushg8/MIT-Cubesat-Ground-Control-Station)** | Python/Flask ground station: SIFT mosaicking, SSIM change detection across passes, and A\* hazard-aware route planning from a live operator dashboard. Runs end to end against a mock satellite. |
 
-- **[MuraltZ CubeSat — Flight Software](https://github.com/ayushg8/MIT-BWSI-Cubesat)** — Raspberry Pi flight software that gates image capture on live IMU stability and nadir lock, scores frames on-board, and downlinks the highest-priority images over a throttled link. Built at MIT Beaver Works.
-- **[MuraltZ CubeSat — Ground Control Station](https://github.com/ayushg8/MIT-Cubesat-Ground-Control-Station)** — Python/Flask ground station: SIFT mosaicking, SSIM change detection across passes, and A\* hazard-aware route planning, driven from a live operator dashboard. Runs end to end against a mock satellite.
-- **[SEEKR](https://github.com/ayushg8/SEEKR)** — Local-first ground-control station and simulator for a search-and-rescue drone swarm: event-sourced mission state, deterministic replay, and a sandboxed local-AI advisor that can't touch the controls.
-- **[slidegen](https://github.com/ayushg8/slidegen)** — AI slide generator that runs on a Claude Code subscription: Claude plans the deck, Gemini renders the imagery, and it exports editable PowerPoint or PDF. Local-first, cents per deck.
+### Software
 
-More: [cell-design-engine](https://github.com/ayushg8/cell-design-engine) (battery cell design over a real PyBaMM simulation), [Prophet](https://github.com/ayushg8/Prophet) (defensive security tooling), [recap](https://github.com/ayushg8/recap) (local-first meeting recorder).
+| | |
+|---|---|
+| **[ui-intelligence](https://github.com/ayushg8/ui-intelligence)** | Design-intelligence system for AI coding agents: product archetypes, measured craft references, and a render-look-score loop so agent-built interfaces stop looking generated. |
+| **[Audible](https://github.com/ayushg8/Audible)** | Football coaching software: ingests game film, runs AI vision to tag coverages and tendencies, and generates game plans and scouting reports. |
 
-### Skills
+### Stack
 
-Python · Java · JavaScript/TypeScript · ROS · computer vision · CAD · soldering & hardware · FPV drone building
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,react,nextjs,nodejs,flask,raspberrypi,ros,opencv,postgres,linux,git&perline=14" alt="Python, Java, TypeScript, JavaScript, React, Next.js, Node, Flask, Raspberry Pi, ROS, OpenCV, Postgres, Linux, Git" />
+</p>
